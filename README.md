@@ -1,2 +1,11 @@
 # light-index-replication
-The goal of the project is to replicate Down Jones index using few stocks.  The stock are chosen using linear optimization. The theory is based on  section 12.3 of the first edition of Cornuejols and Tutuncus book (C&amp;T 2007), “Optimization methods in finance.” 
+
+The goal of this project is to replicate the Dow Jones Industrial Average
+using a small subset of its constituent stocks. The selected stocks are
+chosen through linear and integer optimization techniques.
+
+The methodology is based on Section 12.3 of the first edition of
+Cornuéjols and Tütüncü (2007), "Optimization Methods in Finance".
+The project implements both an exact mixed-integer programming approach
+and a heuristic Lagrangian-based approach, and evaluates their
+out-of-sample performance.
